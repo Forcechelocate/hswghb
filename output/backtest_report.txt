@@ -1,0 +1,39 @@
+generated 2026-08-04 11:33:32.991048 model=Kronos-base paths=16 lookback=400 T=1.0 top_p=0.9
+
+==============================================================================
+BTC/USDT 24h ahead  [2026-04-26 09:00:00 .. 2026-08-03 09:00:00]   100 origins x 16 paths, horizon 24 bars
+==============================================================================
+ step   MAE Kronos  MAE rand-walk    skill  p10-p90 cov  dir acc
+    1       194.43         149.17  -30.3%          57%      44%
+    7       977.74         683.18  -43.1%          28%      38%
+   13      1352.75         689.12  -96.3%          29%      43%
+   24      1979.29         908.03 -118.0%          21%      50%
+------------------------------------------------------------------------------
+terminal direction hit rate : 50/100 = 50.0%   (binomial p vs 50% = 1.000)
+always-guess-majority baseline: 51.0%  [actual up 49% of windows]
+corr(predicted return, actual return) = -0.128
+predicted return: mean +1.062% sd 3.391% | actual: mean -0.190% sd 1.677%
+------------------------------------------------------------------------------
+long/short on P(up)>50%, 10bps cost, non-overlapping windows:
+  strategy total -26.31%  mean/trade -0.263%  hit 45%  sharpe-ish -0.16
+  buy & hold     -19.03%  mean/window -0.190%
+  ensemble was net-long 47% of the time
+
+==============================================================================
+SPY 1 session ahead  [2026-05-07 09:30:00 .. 2026-08-03 09:30:00]   60 origins x 16 paths, horizon 7 bars
+==============================================================================
+ step   MAE Kronos  MAE rand-walk    skill  p10-p90 cov  dir acc
+    1         4.63           3.14  -47.7%          53%      48%
+    2         5.88           4.22  -39.2%          35%      43%
+    4         6.46           4.35  -48.5%          43%      45%
+    7         6.99           4.90  -42.5%          43%      47%
+------------------------------------------------------------------------------
+terminal direction hit rate : 28/60 = 46.7%   (binomial p vs 50% = 0.699)
+always-guess-majority baseline: 55.0%  [actual up 55% of windows]
+corr(predicted return, actual return) = +0.049
+predicted return: mean -0.512% sd 0.585% | actual: mean +0.057% sd 0.857%
+------------------------------------------------------------------------------
+long/short on P(up)>50%, 2bps cost, non-overlapping windows:
+  strategy total -2.38%  mean/trade -0.040%  hit 47%  sharpe-ish -0.05
+  buy & hold     +3.43%  mean/window +0.057%
+  ensemble was net-long 13% of the time

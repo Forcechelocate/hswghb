@@ -1,0 +1,16 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+
+====================================================================================================
+SPY: 21 held-out sessions (2026-07-06 -> 2026-08-03), 1 session ahead
+random-walk MAE = 4.363 (all bars), 4.972 (session close)
+====================================================================================================
+model                             MAE    skill  MAE close    skill       dir      p    cov    corr
+Kronos-base (pretrained)        4.120    5.6%      4.741    4.6%     12/21   0.66    50%  +0.330
+fine-tuned ft_2mo               4.487   -2.8%      4.968    0.1%     14/21   0.19    52%  +0.144
+fine-tuned ft_3yr               5.177  -18.6%      6.205  -24.8%     12/21   0.66    33%  +0.206
+----------------------------------------------------------------------------------------------------
+skill = 1 - MAE/MAE_randomwalk. Positive beats the baseline; negative is worse than repeating the last price.
+cov = share of bars inside the model's own p10-p90 band (ideal 80%).
+  Kronos-base (pretrained)     long/short +2.58%  (buy&hold +1.78%)  predicted sd 0.265% vs actual sd 0.816%
+  fine-tuned ft_2mo            long/short +1.34%  (buy&hold +1.78%)  predicted sd 0.489% vs actual sd 0.816%
+  fine-tuned ft_3yr            long/short +0.33%  (buy&hold +1.78%)  predicted sd 0.762% vs actual sd 0.816%

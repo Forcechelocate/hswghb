@@ -1,0 +1,13 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Install PyTorch first, matching your CUDA version, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+torch
+
+numpy
+pandas
+matplotlib
+requests
+yfinance
+huggingface_hub
+safetensors
+einops

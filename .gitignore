@@ -1,0 +1,15 @@
+# upstream model code, cloned by setup.sh
+/Kronos/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# regenerable / too large for git
+/data/
+/finetuned/
+
+# local agent config
+.claude/
+output/spy_per_session_comparison.csv
